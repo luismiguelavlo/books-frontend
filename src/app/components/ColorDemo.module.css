@@ -1,0 +1,154 @@
+.container {
+  padding: 2rem 0;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.colorCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.colorCard h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+/* Color Swatches */
+.colorSwatches {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.swatch {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.colorBox {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.swatch span {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.colorSwatches {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.swatch {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  background: var(--surface-secondary);
+}
+
+/* Components Demo */
+.components {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Text Demo */
+.textDemo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.textPrimary {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.textSecondary {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.textMuted {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Border Demo */
+.borderDemo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.borderBox {
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-primary);
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.borderBoxHover {
+  padding: 1rem;
+  border: 1px solid var(--border-hover);
+  border-radius: 8px;
+  color: var(--text-primary);
+  text-align: center;
+  background: var(--surface-secondary);
+  transition: all 0.2s ease;
+}
+
+.shadowBox {
+  padding: 1rem;
+  background: var(--surface);
+  border-radius: 8px;
+  color: var(--text-primary);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .title {
+    font-size: 1.75rem;
+  }
+} 
